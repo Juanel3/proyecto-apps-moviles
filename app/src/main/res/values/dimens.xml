@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Responsive dimensions for checkout -->
+    <dimen name="checkout_margin_horizontal">20dp</dimen>
+    <dimen name="checkout_margin_vertical">8dp</dimen>
+    <dimen name="checkout_padding">20dp</dimen>
+    <dimen name="checkout_card_radius">16dp</dimen>
+    <dimen name="checkout_card_elevation">4dp</dimen>
+    <dimen name="checkout_panel_margin_bottom">120dp</dimen>
+    <dimen name="checkout_scroll_padding_bottom">160dp</dimen>
+    <dimen name="checkout_icon_size">28dp</dimen>
+    <dimen name="checkout_button_height">56dp</dimen>
+    <dimen name="checkout_text_size_large">20sp</dimen>
+    <dimen name="checkout_text_size_medium">16sp</dimen>
+    <dimen name="checkout_text_size_small">14sp</dimen>
+    <dimen name="checkout_text_size_xlarge">22sp</dimen>
+    <dimen name="checkout_text_size_xxlarge">24sp</dimen>
+    <dimen name="space_16">16dp</dimen>
+
+    <!-- Tracking screen dimensions -->
+    <dimen name="tracking_margin_horizontal">20dp</dimen>
+    <dimen name="tracking_margin_vertical">8dp</dimen>
+    <dimen name="tracking_padding">20dp</dimen>
+    <dimen name="tracking_card_radius">20dp</dimen>
+    <dimen name="tracking_card_elevation">6dp</dimen>
+    <dimen name="tracking_icon_size">32dp</dimen>
+    <dimen name="tracking_icon_size_small">24dp</dimen>
+    <dimen name="tracking_text_size_large">18sp</dimen>
+    <dimen name="tracking_text_size_medium">16sp</dimen>
+    <dimen name="tracking_text_size_small">14sp</dimen>
+    <dimen name="tracking_text_size_xsmall">12sp</dimen>
+    <dimen name="tracking_map_height">320dp</dimen>
+    <dimen name="tracking_button_margin_bottom">100dp</dimen>
+    <dimen name="tracking_header_padding">16dp</dimen>
+    <dimen name="tracking_content_padding">24dp</dimen>
+
+    <!-- Add Address and Add Card screen dimensions -->
+    <dimen name="add_screen_margin_horizontal">20dp</dimen>
+    <dimen name="add_screen_margin_vertical">8dp</dimen>
+    <dimen name="add_screen_padding">16dp</dimen>
+    <dimen name="add_screen_card_radius">16dp</dimen>
+    <dimen name="add_screen_card_elevation">4dp</dimen>
+    <dimen name="add_screen_icon_size">32dp</dimen>
+    <dimen name="add_screen_text_size_large">20sp</dimen>
+    <dimen name="add_screen_text_size_medium">16sp</dimen>
+    <dimen name="add_screen_text_size_small">14sp</dimen>
+    <dimen name="add_screen_button_height">56dp</dimen>
+    <dimen name="add_screen_button_margin_bottom">100dp</dimen>
+    <dimen name="add_screen_header_padding">16dp</dimen>
+    <dimen name="add_screen_content_padding">20dp</dimen>
+    <dimen name="add_screen_input_margin">16dp</dimen>
+
+    <!-- Catalog Screen Dimensions -->
+    <dimen name="catalog_margin_horizontal">20dp</dimen>
+    <dimen name="catalog_margin_vertical">16dp</dimen>
+    <dimen name="catalog_padding">16dp</dimen>
+    <dimen name="catalog_card_radius">16dp</dimen>
+    <dimen name="catalog_card_elevation">8dp</dimen>
+    <dimen name="catalog_text_size_large">20sp</dimen>
+    <dimen name="catalog_text_size_medium">16sp</dimen>
+    <dimen name="catalog_text_size_small">14sp</dimen>
+    <dimen name="catalog_header_height">200dp</dimen>
+    <dimen name="catalog_button_size">48dp</dimen>
+    <dimen name="catalog_search_height">56dp</dimen>
+    <dimen name="catalog_item_margin">16dp</dimen>
+    <dimen name="catalog_item_padding">16dp</dimen>
+    <dimen name="catalog_scroll_padding_bottom">100dp</dimen>
+
+    <!-- Product Item Dimensions -->
+    <dimen name="product_item_width">180dp</dimen>
+    <dimen name="product_item_height">280dp</dimen>
+    <dimen name="product_image_height">164dp</dimen>
+    <dimen name="product_text_size_title">16sp</dimen>
+    <dimen name="product_text_size_price">18sp</dimen>
+    <dimen name="product_button_size">36dp</dimen>
+    <dimen name="product_card_radius">12dp</dimen>
+    <dimen name="product_card_elevation">4dp</dimen>
+    <dimen name="product_card_margin">8dp</dimen>
+    <dimen name="product_info_padding">12dp</dimen>
+
+    <!-- Responsive Header Dimensions -->
+    <dimen name="header_padding_horizontal">20dp</dimen>
+    <dimen name="header_padding_vertical">48dp</dimen>
+    <dimen name="header_text_size">28sp</dimen>
+    <dimen name="header_icon_size">32dp</dimen>
+    <dimen name="header_margin_top">?attr/actionBarSize</dimen>
+    <dimen name="header_content_margin_top">160dp</dimen>
+</resources>

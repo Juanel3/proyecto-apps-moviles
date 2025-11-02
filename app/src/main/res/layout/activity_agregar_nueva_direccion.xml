@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:fitsSystemWindows="true"
+    tools:context=".AddAddressActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header mejorado -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/brown"
+            android:elevation="12dp"
+            android:fitsSystemWindows="true"
+            android:paddingTop="?attr/actionBarSize">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <ImageButton
+                    android:id="@+id/btnBackAddAddress"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/circle_background"
+                    android:src="@drawable/ic_arrow_back"
+                    android:contentDescription="Volver"
+                    android:backgroundTint="@android:color/white"
+                    android:elevation="4dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Agregar Dirección"
+                        android:textSize="@dimen/add_screen_text_size_large"
+                        android:textStyle="bold"
+                        android:textColor="#2C2C2C" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Completa la información de entrega"
+                        android:textSize="@dimen/add_screen_text_size_small"
+                        android:textColor="#666666"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ScrollView para contenido -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true"
+            android:paddingBottom="@dimen/add_screen_button_margin_bottom"
+            android:clipToPadding="false"
+            android:paddingHorizontal="@dimen/add_screen_margin_horizontal"
+            android:paddingVertical="@dimen/add_screen_margin_vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Información principal de la dirección -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/add_screen_margin_vertical"
+                    app:cardCornerRadius="@dimen/add_screen_card_radius"
+                    app:cardElevation="@dimen/add_screen_card_elevation"
+                    android:backgroundTint="@android:color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/add_screen_content_padding">
+
+                        <!-- Header de la card -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin"
+                            android:paddingVertical="8dp"
+                            android:background="#F8F9FA"
+                            android:paddingHorizontal="16dp">
+
+                            <ImageView
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:src="@android:drawable/ic_menu_myplaces"
+                                android:contentDescription="Dirección"
+                                android:backgroundTint="@color/brown"
+                                android:layout_marginEnd="12dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Información Principal"
+                                android:textSize="@dimen/add_screen_text_size_medium"
+                                android:textStyle="bold"
+                                android:textColor="#2C2C2C" />
+                        </LinearLayout>
+
+                        <!-- Nombre de la dirección -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin"
+                            android:hint="Nombre de la dirección"
+                            app:boxStrokeColor="@color/brown"
+                            app:hintTextColor="@color/brown"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            app:startIconDrawable="@android:drawable/ic_menu_edit"
+                            app:startIconTint="@color/brown">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/editNombreDireccion"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textCapWords"
+                                android:text="Casa" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Dirección completa -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin"
+                            android:hint="Dirección completa"
+                            app:boxStrokeColor="@color/brown"
+                            app:hintTextColor="@color/brown"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            app:startIconDrawable="@android:drawable/ic_menu_myplaces"
+                            app:startIconTint="@color/brown">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/editDireccionCompleta"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textCapWords"
+                                android:text="Calle Principal 123, Col. Centro" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Ciudad y Estado en una fila -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin">
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginEnd="8dp"
+                                android:hint="Ciudad"
+                                app:boxStrokeColor="@color/brown"
+                                app:hintTextColor="@color/brown"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/editCiudadDireccion"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="textCapWords"
+                                    android:text="Monterrey" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginStart="8dp"
+                                android:hint="Estado"
+                                app:boxStrokeColor="@color/brown"
+                                app:hintTextColor="@color/brown"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/editEstadoDireccion"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="textCapWords"
+                                    android:text="Nuevo León" />
+                            </com.google.android.material.textfield.TextInputLayout>
+                        </LinearLayout>
+
+                        <!-- Código Postal -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="Código Postal"
+                            app:boxStrokeColor="@color/brown"
+                            app:hintTextColor="@color/brown"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            app:startIconDrawable="@android:drawable/ic_menu_agenda"
+                            app:startIconTint="@color/brown">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/editCodigoPostalDireccion"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="number"
+                                android:text="64000" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Información de contacto -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/add_screen_margin_vertical"
+                    app:cardCornerRadius="@dimen/add_screen_card_radius"
+                    app:cardElevation="@dimen/add_screen_card_elevation"
+                    android:backgroundTint="@android:color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/add_screen_content_padding">
+
+                        <!-- Header de la card -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin"
+                            android:paddingVertical="8dp"
+                            android:background="#F8F9FA"
+                            android:paddingHorizontal="16dp">
+
+                            <ImageView
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:src="@android:drawable/ic_menu_call"
+                                android:contentDescription="Contacto"
+                                android:backgroundTint="@color/brown"
+                                android:layout_marginEnd="12dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Información de Contacto"
+                                android:textSize="@dimen/add_screen_text_size_medium"
+                                android:textStyle="bold"
+                                android:textColor="#2C2C2C" />
+                        </LinearLayout>
+
+                        <!-- Teléfono de contacto -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin"
+                            android:hint="Teléfono de contacto"
+                            app:boxStrokeColor="@color/brown"
+                            app:hintTextColor="@color/brown"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            app:startIconDrawable="@android:drawable/ic_menu_call"
+                            app:startIconTint="@color/brown">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/editTelefonoDireccion"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="phone"
+                                android:text="+52 81 1234 5678" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Referencias -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:boxStrokeColor="@color/brown"
+                            app:hintTextColor="@color/brown"
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            app:startIconDrawable="@android:drawable/ic_menu_info_details"
+                            app:startIconTint="@color/brown">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/editReferenciasDireccion"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="textCapWords"
+                                android:hint="Ej: Casa azul, portón negro, timbre rojo" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Información de entrega -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/add_screen_margin_vertical"
+                    app:cardCornerRadius="@dimen/add_screen_card_radius"
+                    app:cardElevation="@dimen/add_screen_card_elevation"
+                    android:backgroundTint="@android:color/white">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/add_screen_content_padding">
+
+                        <!-- Header de la card -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="@dimen/add_screen_input_margin"
+                            android:paddingVertical="8dp"
+                            android:background="#F8F9FA"
+                            android:paddingHorizontal="16dp">
+
+                            <ImageView
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:src="@android:drawable/ic_menu_recent_history"
+                                android:contentDescription="Entrega"
+                                android:backgroundTint="@color/brown"
+                                android:layout_marginEnd="12dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Información de Entrega"
+                                android:textSize="@dimen/add_screen_text_size_medium"
+                                android:textStyle="bold"
+                                android:textColor="#2C2C2C" />
+                        </LinearLayout>
+
+                        <!-- Tiempo estimado -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="12dp"
+                            android:paddingVertical="12dp"
+                            android:background="#F8F9FA"
+                            android:paddingHorizontal="16dp">
+
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:src="@android:drawable/ic_menu_recent_history"
+                                android:contentDescription="Tiempo"
+                                android:backgroundTint="@color/brown"
+                                android:layout_marginEnd="12dp" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Tiempo estimado de entrega"
+                                    android:textSize="@dimen/add_screen_text_size_small"
+                                    android:textColor="#666666" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="30-45 minutos"
+                                    android:textSize="@dimen/add_screen_text_size_medium"
+                                    android:textStyle="bold"
+                                    android:textColor="#2C2C2C"
+                                    android:layout_marginTop="2dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <!-- Costo de envío -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:paddingVertical="12dp"
+                            android:background="#F8F9FA"
+                            android:paddingHorizontal="16dp">
+
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:src="@android:drawable/ic_menu_send"
+                                android:contentDescription="Costo"
+                                android:backgroundTint="@color/brown"
+                                android:layout_marginEnd="12dp" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Costo de envío"
+                                    android:textSize="@dimen/add_screen_text_size_small"
+                                    android:textColor="#666666" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="$60.00 MXN"
+                                    android:textSize="@dimen/add_screen_text_size_medium"
+                                    android:textStyle="bold"
+                                    android:textColor="#2C2C2C"
+                                    android:layout_marginTop="2dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+    <!-- Botón fijo mejorado -->
+    <Button
+        android:id="@+id/btnGuardarDireccion"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/add_screen_button_height"
+        android:text="Guardar Dirección"
+        android:textSize="@dimen/add_screen_text_size_medium"
+        android:textStyle="bold"
+        android:backgroundTint="@color/brown"
+        android:textColor="@android:color/white"
+        android:paddingVertical="16dp"
+        android:layout_marginHorizontal="@dimen/add_screen_margin_horizontal"
+        android:layout_marginBottom="@dimen/add_screen_button_margin_bottom"
+        android:layout_gravity="bottom"
+        android:elevation="12dp"
+        app:icon="@android:drawable/ic_menu_save"
+        app:iconTint="@android:color/white"
+        app:iconPadding="8dp" />
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationAddAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@android:color/white"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="labeled"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

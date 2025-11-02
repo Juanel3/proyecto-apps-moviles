@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    android:backgroundTint="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Fila superior: Imagen y texto -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Imagen del producto -->
+            <ImageView
+                android:id="@+id/imgProductoCarrito"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/sample_cake"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="Producto" />
+
+            <!-- Info principal: nombre y precio -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtNombreCarrito"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Pastel chocolate con nuez"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C2C2C"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="6dp" />
+
+                <TextView
+                    android:id="@+id/txtPrecioCarrito"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="$230.00"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/brown" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Fila inferior: Controles -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+            
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.MaterialComponents.Button"
+                android:id="@+id/btnMenosCarrito"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:text="-"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:padding="0dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@color/brown"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="22dp"
+                app:strokeWidth="0dp"
+                android:layout_marginEnd="10dp" />
+
+            <TextView
+                android:id="@+id/txtCantidadCarrito"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="40dp"
+                android:text="1"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2C2C2C"
+                android:layout_marginHorizontal="10dp" />
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.MaterialComponents.Button"
+                android:id="@+id/btnMasCarrito"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:text="+"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:padding="0dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@color/brown"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="22dp"
+                app:strokeWidth="0dp"
+                android:layout_marginStart="10dp" />
+            
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.button.MaterialButton
+                style="@style/Widget.MaterialComponents.Button"
+                android:id="@+id/btnEliminarCarrito"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:text="✕"
+                android:textSize="24sp"
+                android:padding="0dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@color/rojo_error"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="22dp"
+                app:strokeWidth="0dp"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

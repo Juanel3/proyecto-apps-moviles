@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="pastel_fresas">Pastel de fresas</string>
+    <string name="precio_280">$280</string>
+    <string name="agregar_al_carrito">Agregar al carrito</string>
+</resources>

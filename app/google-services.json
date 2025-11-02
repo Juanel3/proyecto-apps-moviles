@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "163363089285",
+    "project_id": "pastelerialety-5cabf",
+    "storage_bucket": "pastelerialety-5cabf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163363089285:android:a7e2f5459ad4e7cd71f2ec",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoFus_1wdUP-H801WaDBN1TsbRD3ZiyxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
